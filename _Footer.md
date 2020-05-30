@@ -1,1 +1,3 @@
+- [Home](https://github.com/didix21/Shusky/wiki)
 - [Advanced installation](https://github.com/didix21/Shusky/wiki/Advanced-installation)
+- [Advanced configurations](https://github.com/didix21/Shusky/wiki/Advanded-configurations)
