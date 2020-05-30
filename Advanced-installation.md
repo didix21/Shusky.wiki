@@ -1,6 +1,6 @@
 ## Installation overview
 
-Shusky requires a `.shusky.yml` file. This file must contain the hooks you want to install. If the hook is not defined in this file shusky will not install it. 
+Shusky requires a `.shusky.yml` file. This file must contain the hooks you want to install. If the hook is not defined in this file shusky is not going to install it. If you delete a hook from the `.shusky.yml` that was previously installed and run `shusky install` is going to delete it.
 
 For installing shusky you must run:
 ``` bash
