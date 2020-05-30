@@ -1,3 +1,11 @@
+# Advanced installation
+
+Shusky requires a `.shusky.yml` file. This file must contain the hooks you want to install. If the hook is not defined in this file shusky will not install it. 
+
+For installing shusky you must run:
+``` bash
+swift run -c release shusky install
+```
 
 
 
