@@ -1,3 +1,10 @@
+## Table of contents
+
+- [Overview](#overview)
+- [Available hooks](#available-hooks)
+- [Shusky config keys](#shusky-config-keys)
+    - [Run](#run)
+
 ## Overview
 
 Example of `.shusky.yml` configuration:
@@ -10,6 +17,21 @@ pre-commit:
     - swift run -c release swiftlint lint .
     - git add -A
 ```
+
+## Avaialable hooks
+
+* applypatch-msg
+* pre-applypatch
+* post-applypatch
+* pre-commit
+* pre-merge-commit
+* prepare-commit-msg
+* commit-msg
+* post-commit
+* pre-rebase
+* post-checkout
+* post-merge
+* pre-push
 
 ## Shusky config keys
 
