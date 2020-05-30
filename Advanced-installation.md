@@ -12,5 +12,8 @@ swift run -c release shusky install
 <details><summary><code>-h, --help</code>: will display help</summary>
 </details>
 
+<details><summary><code>--package-path</code>: Set Swift Package Manager path, if Package.swift is not in the root.</summary>
+</details>
+
 
 
