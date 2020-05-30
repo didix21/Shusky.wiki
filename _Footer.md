@@ -1,1 +1,1 @@
-- [Advanced installation](#advanced-installation)
+- [Advanced installation](https://github.com/didix21/Shusky/wiki/Advanced-installation)
