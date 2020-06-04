@@ -7,6 +7,13 @@ For installing shusky you must run:
 swift run -c release shusky install
 ```
 
+## Flags
+
+
+<details><summary><code>--all</code>: Install all git hooks.</summary>
+</details>
+
+
 ## Subcommands
 
 <details><summary><code>-h, --help</code>: will display help</summary>
@@ -14,6 +21,7 @@ swift run -c release shusky install
 
 <details><summary><code>--package-path</code>: Set Swift Package Manager path, if Package.swift is not in the root.</summary>
 </details>
+
 
 
 
