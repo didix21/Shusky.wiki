@@ -7,10 +7,17 @@ For installing shusky you must run:
 swift run -c release shusky install
 ```
 
+
 ## Flags
 
 
 <details><summary><code>--all</code>: Install all git hooks.</summary>
+<p>
+
+```bash
+swift run -c release shusky install --all
+```
+</p>
 </details>
 
 
