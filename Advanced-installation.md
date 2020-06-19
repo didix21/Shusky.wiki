@@ -20,6 +20,23 @@ swift run -c release shusky install --all
 </details>
 
 
+
+<details><summary><code>--overwrite</code>: Allow shusky to overwrite any git hook file when installing, if it already exists.</summary>
+<p>
+
+- If you want to delete your old git hooks and be replaced by shusky configuration use this:
+```bash
+swift run -c release shusky install --overwrite
+```
+
+- Can be combined with `--all` flag.
+```bash
+swift run -c release shusky install --all --overwrite
+```
+</p>
+</details>
+
+
 ## Subcommands
 
 <details><summary><code>-h, --help</code>: will display help</summary>
