@@ -92,8 +92,7 @@ pre-commit:
         critical: false
 ```
 
-If command fails will warn you:
-![warn](https://github.com/didix21/Shusky/tree/master/docs/images/warn.png)
+If the command fails, it will warn you.
 
 </p>
 </details>
