@@ -127,8 +127,8 @@ pre-commit:
         command: swiftlint lint .
 ```
 
-- If the binary exists will run: `./.build/debug/swiftlint lint .`.
-- If the binary doesn't exist will run: `swift run swiftlint lint .`.
+- If the binary exists will run: `./.build/debug/swiftlint lint ./`.
+- If the binary doesn't exist will run: `swift run swiftlint lint ./`.
 </p>
 </details>
 
